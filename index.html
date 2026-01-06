@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhineshwaran | Personal Portfolio</title>
+
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- ========== SIDEBAR ========== -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Dhineshwaran" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Dhineshwaran">Dhineshwaran</h1>
+          <p class="title">Java & Full Stack Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:kit28.24bcb013@gmail.com" class="contact-link">
+                kit28.24bcb013@gmail.com
+              </a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+918524913507" class="contact-link">
+                +91 8524913507
+              </a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Coimbatore, Tamil Nadu, India</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://github.com/dhineshwaran-s" target="_blank" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/dhineshwaran-s" target="_blank" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </aside>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="main-content">
+
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ========== ABOUT ========== -->
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I am a Computer Science and Business Systems student with strong interest in
+            Java development and backend technologies.
+          </p>
+          <p>
+            Currently learning Data Structures and Spring Boot while building academic
+            and personal projects.
+          </p>
+        </section>
+
+        <section class="service">
+          <h3 class="h3 service-title">What I'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Java Development</h4>
+                <p class="service-item-text">
+                  Core Java, OOPS concepts and backend development using Spring Boot.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Development</h4>
+                <p class="service-item-text">
+                  HTML, CSS and JavaScript based responsive web applications.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+        </section>
+
+      </article>
+
+      <!-- ========== RESUME ========== -->
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+          <h3 class="h3">Education</h3>
+
+          <p class="timeline-text">
+            <b>KIT – Kalaignarkarunanidhi Institute Of Technology</b><br>
+            B.Tech – Computer Science and Business Systems (2024 – 2028)<br>
+            CGPA: 7.91 / 10.0<br>
+            Coursework: Java, OOPS, Data Structures (Learning), Web Technologies
+          </p>
+        </section>
+
+        <section class="timeline">
+          <h3 class="h3">Projects</h3>
+
+          <p class="timeline-text">
+            <b>To-Do List Application (Java Desktop)</b><br>
+            Learning Java application structure and implementation.
+          </p>
+
+          <p class="timeline-text">
+            <b>E-Kart (Spring Boot Web Application)</b><br>
+            Learning backend development using Spring Boot (Ongoing).
+          </p>
+        </section>
+
+        <section class="timeline">
+          <h3 class="h3">Technical Skills</h3>
+          <p class="timeline-text">
+            C, C++, Java, OOPS, HTML, CSS, JavaScript, Git, GitHub
+          </p>
+        </section>
+
+        <section class="timeline">
+          <h3 class="h3">Competitive Programming</h3>
+          <p class="timeline-text">
+            <b>LeetCode:</b> Max Rating 1463 | Solved 50+ | Top 85.78%<br>
+            <b>CodeChef:</b> Max Rating 1292 | 1⭐ | Problems Solved: 910+
+          </p>
+        </section>
+
+      </article>
+
+      <!-- ========== CONTACT ========== -->
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="contact-form">
+          <form class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" data-form-btn disabled>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+        </section>
+
+
+      </article>
+
+    </div>
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
